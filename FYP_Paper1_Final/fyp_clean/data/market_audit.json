@@ -1,0 +1,128 @@
+[
+  {
+    "surface": "spxw_0825_1545",
+    "raw_rows": 13306,
+    "selected_put_quotes": 63,
+    "n_train": 33,
+    "n_holdout": 30,
+    "parity": [
+      {
+        "expiration": "2023-09-25",
+        "forward": 4428.600206983946,
+        "discount": 0.9949945860426889,
+        "parity_train_rms_raw": 0.36680920773877895,
+        "parity_holdout_rms_raw": 0.5016623037792514,
+        "bound_active": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "expiration": "2023-11-17",
+        "forward": 4457.664966586424,
+        "discount": 0.9878149313333983,
+        "parity_train_rms_raw": 0.6950957803529065,
+        "parity_holdout_rms_raw": 0.552338956500214,
+        "bound_active": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "expiration": "2024-01-31",
+        "forward": 4502.334511307164,
+        "discount": 0.9757939113517362,
+        "parity_train_rms_raw": 0.3149496939796205,
+        "parity_holdout_rms_raw": 0.3636937163347917,
+        "bound_active": [
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  {
+    "surface": "spx_0921_1030",
+    "raw_rows": 2643,
+    "selected_put_quotes": 63,
+    "n_train": 33,
+    "n_holdout": 30,
+    "parity": [
+      {
+        "expiration": "2023-10-20",
+        "forward": 4378.4045910732875,
+        "discount": 0.9952780769310766,
+        "parity_train_rms_raw": 0.07168455197733013,
+        "parity_holdout_rms_raw": 0.12629346085193804,
+        "bound_active": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "expiration": "2023-12-15",
+        "forward": 4405.721189213192,
+        "discount": 0.9866390835345301,
+        "parity_train_rms_raw": 0.0919281020321197,
+        "parity_holdout_rms_raw": 0.10206013544519543,
+        "bound_active": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "expiration": "2024-01-19",
+        "forward": 4427.816573933195,
+        "discount": 0.9808884329733382,
+        "parity_train_rms_raw": 0.11662325093202894,
+        "parity_holdout_rms_raw": 0.1030016840149812,
+        "bound_active": [
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  {
+    "surface": "spx_0921_1530",
+    "raw_rows": 2643,
+    "selected_put_quotes": 55,
+    "n_train": 29,
+    "n_holdout": 26,
+    "parity": [
+      {
+        "expiration": "2023-10-20",
+        "forward": 4352.849765947086,
+        "discount": 0.9954595829698187,
+        "parity_train_rms_raw": 0.3161414236038193,
+        "parity_holdout_rms_raw": 0.24027427729931197,
+        "bound_active": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "expiration": "2023-12-15",
+        "forward": 4379.82658679824,
+        "discount": 0.9872594513454829,
+        "parity_train_rms_raw": 0.435336619778878,
+        "parity_holdout_rms_raw": 0.3171552080888397,
+        "bound_active": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "expiration": "2024-02-16",
+        "forward": 4416.97179053412,
+        "discount": 0.9767817269401883,
+        "parity_train_rms_raw": 0.03273175031703438,
+        "parity_holdout_rms_raw": 0.43620478011609426,
+        "bound_active": [
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  }
+]
