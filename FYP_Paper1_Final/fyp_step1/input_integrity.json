@@ -1,0 +1,18 @@
+{
+  "source": "fyp_clean/results/refinement_0_8_0.25.json",
+  "sha256": "ac9e013351a983354d057fc67094069000056ff08d547404e316ff7ab9d4bd5f",
+  "unchanged_fields": [
+    "y",
+    "delta",
+    "center",
+    "R",
+    "M",
+    "E",
+    "d",
+    "e",
+    "q",
+    "model",
+    "center_jets",
+    "box_jets"
+  ]
+}
