@@ -1,6 +1,6 @@
 # Basic Heston PDE option pricing
 
-基础 PDE 期权定价学习项目。保留固定参数下的欧式看跌期权定价、非均匀网格和 Crank–Nicolson 时间推进。
+A basic PDE option-pricing learning project covering European put pricing with fixed model parameters, a nonuniform grid, and Crank–Nicolson time stepping.
 
 ## Run
 
@@ -22,6 +22,6 @@ Spot is fixed at 100, with no dividends. The example uses initial variance v0=0.
 
 The payoff is max(K-S, 0). The solver evolves the Heston pricing PDE on a finite log-price/variance domain, using initial implicit half steps followed by Crank–Nicolson steps. Prices are interpolated at the initial spot and variance.
 
-这是数值定价示例；网格密度、截断域和边界处理会影响误差。此版本仅涵盖基础定价。
+This is a numerical pricing example. Grid resolution, domain truncation and boundary treatment affect the error. This version covers basic pricing only.
 
 Adapted from the pricing component in the supplied project archive, with calibration and research infrastructure removed. The nonuniform grid follows the idea of in 't Hout & Foulon (2010), *ADI finite difference schemes for option pricing in the Heston model with correlation*. Code preparation used AI assistance.
