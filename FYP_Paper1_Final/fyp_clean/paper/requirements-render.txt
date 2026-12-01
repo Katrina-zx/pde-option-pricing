@@ -1,2 +1,0 @@
-markdown==3.11.3
-weasyprint==70.0

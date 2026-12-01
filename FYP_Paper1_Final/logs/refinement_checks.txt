@@ -1,5 +1,0 @@
-direct spot 1
-direct spot 2
-direct spot 3
-direct spot 4
-PASS 200 identities 4 direct checks 24 /25 online

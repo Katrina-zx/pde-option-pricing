@@ -1,1 +1,0 @@
-CSV tables reproduce the manuscript display precision. Exact ball endpoints and input records are in fyp_clean/results and fyp_step1/result.json, validation.json and fallback.json. Figure results.png shows cumulative, exploratory refinements; these are not independent validation populations.
