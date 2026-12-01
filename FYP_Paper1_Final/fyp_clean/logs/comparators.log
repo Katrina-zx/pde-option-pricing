@@ -1,0 +1,16 @@
+SPOT sim_0_0.05_0.001.json 0
+SPOT sim_0_0.25_0.001.json 0
+SPOT sim_1_0.05_0.001.json 0
+SPOT sim_1_0.25_0.001.json 0
+SPOT sim_2_0.05_0.001.json 0
+SPOT sim_2_0.25_0.001.json 0
+SPOT sim_3_0.05_0.001.json 0
+SPOT sim_3_0.25_0.001.json 0
+SPOT sim_3_0.25_0.01.json 0
+SPOT sim_4_0.05_0.001.json 0
+SPOT sim_4_0.25_0.001.json 0
+SPOT sim_4_0.25_0.01.json 0
+SPOT sim_5_0.05_0.001.json 0
+SPOT sim_5_0.25_0.001.json 0
+SPOT sim_5_0.25_0.01.json 0
+{'initial_exceedances': 346, 'two_sided_exceedances': 0, 'direct_spot_exceedances': 0, 'updates': 800, 'scope': 'Initial floating refits were not exact benchmarks. Bounds for both approximations are required. Direct spots recompute Fourier integrals at reference candidates, rather than using saved Taylor jets.'}

@@ -1,0 +1,71 @@
+9 analytic assertions passed: exact moving solution, tiled cover, invalid uncertainty rejection
+3001 polynomial consistency assertions passed; sampling is a test, not a proof
+3001 polynomial consistency assertions passed; sampling is a test, not a proof
+401 online nonlinear diagnostic checks passed
+All three curated snapshots reproduced byte-for-byte
+{"checks": 690, "families_replayed": 44, "updates_replayed": 300, "floating_diagnostic_exceedances": 0, "recorded_errors": [{"file": "sim_4_0.05_0.02.json", "error": "ValueError('housing outside domain')"}], "scope": "Full arithmetic construction replay from saved jets; not an independent recomputation of interval integrals or formal code verification."}
+/workspace/scratch/22f302246d46/fyp_clean
+                           case  ...                                 error
+0    market_spx_0921_1030_1_0.1  ...                                  None
+1   market_spx_0921_1030_1_0.25  ...                                  None
+2    market_spx_0921_1530_1_0.1  ...                                  None
+3   market_spx_0921_1530_1_0.25  ...                                  None
+4   market_spxw_0825_1545_1_0.1  ...                                  None
+5                      order4_0  ...                                  None
+6                      order4_1  ...                                  None
+7                      order4_3  ...                                  None
+8                      order4_4  ...                                  None
+9              sim_0_0.05_0.001  ...                                  None
+10              sim_0_0.05_0.01  ...                                  None
+11              sim_0_0.05_0.02  ...                                  None
+12             sim_0_0.25_0.001  ...                                  None
+13              sim_0_0.25_0.01  ...                                  None
+14              sim_0_0.25_0.02  ...                                  None
+15             sim_1_0.05_0.001  ...                                  None
+16              sim_1_0.05_0.01  ...                                  None
+17              sim_1_0.05_0.02  ...                                  None
+18             sim_1_0.25_0.001  ...                                  None
+19              sim_1_0.25_0.01  ...                                  None
+20              sim_1_0.25_0.02  ...                                  None
+21             sim_2_0.05_0.001  ...                                  None
+22              sim_2_0.05_0.01  ...                                  None
+23              sim_2_0.05_0.02  ...                                  None
+24             sim_2_0.25_0.001  ...                                  None
+25              sim_2_0.25_0.01  ...                                  None
+26              sim_2_0.25_0.02  ...                                  None
+27             sim_3_0.05_0.001  ...                                  None
+28              sim_3_0.05_0.01  ...                                  None
+29              sim_3_0.05_0.02  ...                                  None
+30             sim_3_0.25_0.001  ...                                  None
+31              sim_3_0.25_0.01  ...                                  None
+32              sim_3_0.25_0.02  ...                                  None
+33             sim_4_0.05_0.001  ...                                  None
+34              sim_4_0.05_0.01  ...                                  None
+35              sim_4_0.05_0.02  ...  ValueError('housing outside domain')
+36             sim_4_0.25_0.001  ...                                  None
+37              sim_4_0.25_0.01  ...                                  None
+38              sim_4_0.25_0.02  ...                                  None
+39             sim_5_0.05_0.001  ...                                  None
+40              sim_5_0.05_0.01  ...                                  None
+41              sim_5_0.05_0.02  ...                                  None
+42             sim_5_0.25_0.001  ...                                  None
+43              sim_5_0.25_0.01  ...                                  None
+44              sim_5_0.25_0.02  ...                                  None
+
+[45 rows x 4 columns]
+candidate: [0.02207617356983633, 0.03590971392255768]
+parameter bounds: [2.3875956863987484e-10, 6.538074759823144e-10]
+largest pointwise price bound: 3.3024231358896405e-08
+<IPython.core.display.Markdown object>
+<IPython.core.display.Image object>
+{'initial_exceedances': 346, 'two_sided_exceedances': 0, 'direct_spot_exceedances': 0, 'updates': 800}
+          surface  ...  RMS_bound
+0   spx_0921_1030  ...   0.004850
+1   spx_0921_1030  ...   0.004765
+2   spx_0921_1530  ...   0.003399
+3   spx_0921_1530  ...   0.002636
+4  spxw_0825_1545  ...   0.004007
+5  spxw_0825_1545  ...   0.004013
+
+[6 rows x 5 columns]
+EXECUTED 7 CODE CELLS
