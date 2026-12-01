@@ -1,0 +1,4 @@
+Snapshot,Full half-spread,q upper bound,Positive minimum self-map margin,Family seconds,Accepted updates,Worst held-out RMS bound
+spx_0921_1030,Yes,0.393429,1.78e-05,54.96,100/100,0.000254216
+spx_0921_1530,Yes,0.413819,1.26e-05,51.27,100/100,0.00201032
+spxw_0825_1545,Yes,0.137181,3.36e-05,67.26,100/100,0.000116092

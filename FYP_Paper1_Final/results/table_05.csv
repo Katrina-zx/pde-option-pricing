@@ -1,0 +1,6 @@
+Quantity,Separate bounds,Combined coefficients
+First defect component,0.00025775046,0.00006644503
+Second defect component,0.00172844408,0.00044411099
+First self-map margin,-0.000124406,0.000066900
+Second self-map margin,-0.000956351,0.000327982
+Contraction upper bound,0.626631569,0.626631569

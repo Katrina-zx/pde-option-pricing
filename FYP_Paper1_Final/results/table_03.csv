@@ -1,0 +1,4 @@
+Snapshot,Total attempted offline seconds,Median update seconds,Median refit seconds,Estimated break-even updates
+spx_0921_1030,159.91,0.01512,0.02422,17568
+spx_0921_1530,147.93,0.01354,0.02621,11678
+spxw_0825_1545,127.83,0.01549,0.02847,9848
